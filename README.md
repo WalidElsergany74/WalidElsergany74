@@ -6,12 +6,12 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/walid-elsergany-3937431b7/" target="_blank" rel="noreferrer">
+  <a href="https://linkedin.com/in/walid-elsergany" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="36" />
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:walidemad998@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Email" height="36" />
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=walidemad998@gmail.com" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" height="36" />
   </a>
 </p>
 
